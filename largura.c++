@@ -33,15 +33,3 @@ void largura(No* raiz) {
 
     cout << endl;
 }
-
-int main() {
-    No* raiz = new No(1);
-    raiz->esquerda = new No(2);
-    raiz->direita = new No(3);
-    raiz->esquerda->esquerda = new No(4);
-    raiz->esquerda->direita = new No(5);
-
-    largura(raiz);
-
-    return 0;
-}
